@@ -1,0 +1,38 @@
+# Watchlist for the weekly competitor analysis.
+#
+# The agent reads this each run. Seed [[competitor]] entries you want tracked
+# EVERY week (Upwork handles, sites, agencies). The agent also discovers new
+# entrants in the [market] categories. Add/edit freely — this is yours to curate.
+
+current_rate = 30          # your published Upwork hourly rate (USD), for the benchmark
+
+[market]
+# Categories / keywords the agent monitors for rates, demand, and positioning trends.
+keywords = [
+  "Bubble.io developer",
+  "Claude API integration",
+  "AI agent developer",
+  "Claude Code / MCP automation",
+  "n8n automation",
+  "Make.com automation",
+  "no-code SaaS MVP",
+]
+channels = ["Upwork", "Toptal", "LinkedIn", "X"]
+
+# ---------------------------------------------------------------------------
+# Seed competitors — replace these examples with real handles/URLs you want
+# tracked consistently. Until you do, the agent relies on weekly discovery.
+# ---------------------------------------------------------------------------
+# [[competitor]]
+# name = "Acme No-Code Studio"
+# channel = "Upwork"
+# handle_or_url = "https://www.upwork.com/agencies/..."
+# site = "https://acme.example"
+# notes = "Bubble + OpenAI, undercuts on price"
+#
+# [[competitor]]
+# name = "Jane Doe"
+# channel = "Upwork"
+# handle_or_url = "https://www.upwork.com/freelancers/~..."
+# site = ""
+# notes = "Top Rated Plus, Bubble + automation, ~$70/hr"

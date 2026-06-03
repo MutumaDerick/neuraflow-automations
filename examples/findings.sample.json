@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "week": "2026-W23",
+    "generated": "2026-06-03",
+    "period": "2026-05-27 to 2026-06-03",
+    "sample": true
+  },
+  "executive_summary": [
+    "Illustrative example data — demonstrates the report layout, not real research.",
+    "Demand for AI-integrated no-code work is rising faster than for build-only work.",
+    "Specialists who combine app-building with AI/automation command a clear rate premium.",
+    "An adjacent specialty is still largely unclaimed in marketplace marketing copy."
+  ],
+  "competitors": [
+    {
+      "name": "Studio Alpha",
+      "channel": "Marketplace",
+      "handle_or_url": "https://example.com/studio-alpha",
+      "positioning": "No-code MVPs, fast and budget-friendly. Leads on speed and price.",
+      "rate": "$45/hr",
+      "offerings": ["No-code MVP", "Chatbot", "Zapier automation"],
+      "recent_move": "Added a low-cost 'AI agent' starter package.",
+      "source": "https://example.com/studio-alpha"
+    },
+    {
+      "name": "Beta Freelance",
+      "channel": "Marketplace",
+      "handle_or_url": "https://example.com/beta",
+      "positioning": "Top-rated app + automation specialist with strong reviews.",
+      "rate": "$72/hr",
+      "offerings": ["SaaS MVP", "Workflow automation", "Payments"],
+      "recent_move": "Raised published hourly rate.",
+      "source": "https://example.com/beta"
+    },
+    {
+      "name": "Gamma Agency",
+      "channel": "LinkedIn",
+      "handle_or_url": "https://example.com/gamma",
+      "positioning": "AI workflow agency targeting ops teams; ROI-led messaging.",
+      "rate": "$60/hr (team)",
+      "offerings": ["Automation systems", "AI ops", "Internal tools"],
+      "recent_move": "Published a 'hours saved' case study.",
+      "source": "https://example.com/gamma"
+    }
+  ],
+  "market_signals": [
+    {
+      "signal": "Postings mentioning AI agents / AI integration continue to rise.",
+      "evidence": "Category browsing shows more AI-related posts than the prior month.",
+      "source": "https://example.com/market"
+    },
+    {
+      "signal": "AI-integrated app work commands a premium over build-only work.",
+      "evidence": "Build-only rates cluster lower; AI/automation specialists cluster higher.",
+      "source": "https://example.com/market"
+    },
+    {
+      "signal": "An adjacent specialty is rarely named in profiles or gigs.",
+      "evidence": "Few listings reference it explicitly — a marketing opening.",
+      "source": "https://example.com/market"
+    }
+  ],
+  "rate_benchmark": {
+    "your_rate": 40,
+    "competitor_low": 35,
+    "competitor_median": 65,
+    "competitor_high": 110,
+    "note": "Example: comparable specialists sit above this example rate.",
+    "ladder_implication": "Illustrative — supports a planned rate increase once recent contracts close."
+  },
+  "positioning_gaps": [
+    "An adjacent specialty is unclaimed by tracked competitors — name it explicitly.",
+    "Rivals lead on price or speed; few lead on production-grade quality at scale.",
+    "Build-in-public content is winning inbound for one competitor."
+  ],
+  "action_items": [
+    {
+      "priority": "P1",
+      "category": "Pricing & Rate",
+      "insight": "Peers with similar credentials publish well above this example rate.",
+      "action": "Execute the planned rate increase as soon as the next contracts close.",
+      "tie_in": "Pricing strategy"
+    },
+    {
+      "priority": "P1",
+      "category": "Positioning & Messaging",
+      "insight": "An adjacent specialty is unclaimed in competitor copy.",
+      "action": "Add it to your title/overview and publish a dedicated offering.",
+      "tie_in": "Positioning"
+    },
+    {
+      "priority": "P2",
+      "category": "Channel & Content",
+      "insight": "A competitor is winning inbound from build-in-public posts.",
+      "action": "Publish one case study this week with a concrete metric.",
+      "tie_in": "Content cadence"
+    },
+    {
+      "priority": "P2",
+      "category": "Service / Offer",
+      "insight": "A rival added a cheap entry package to capture volume.",
+      "action": "Keep an entry offer visible, but differentiate on quality, not price.",
+      "tie_in": "Offer ladder"
+    },
+    {
+      "priority": "P3",
+      "category": "Threats / Watch",
+      "insight": "New entrants appeared in the niche this period.",
+      "action": "Add them to the watchlist and re-check next week.",
+      "tie_in": "Competitive watch"
+    }
+  ],
+  "sources": [
+    { "title": "Example market overview", "url": "https://example.com/market" },
+    { "title": "Example competitor profile", "url": "https://example.com/studio-alpha" }
+  ],
+  "caveats": [
+    "SAMPLE DATA — illustrative figures to demonstrate the report; not researched. Replace via a real workflow run.",
+    "Marketplace data can be approximate; treat rate figures as estimates, not confirmed values."
+  ]
+}

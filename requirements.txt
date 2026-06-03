@@ -1,0 +1,18 @@
+# Core dependency — every tool loads secrets from .env
+python-dotenv>=1.0
+
+# Report rendering (tools/render_report_pdf.py); pulls Pillow, fontTools, defusedxml
+fpdf2>=2.8
+
+# ──────────────────────────────────────────────────────────────
+# Add per-workflow dependencies below as tools are built. Common ones:
+#
+# requests                    # HTTP / REST calls
+# beautifulsoup4              # HTML parsing
+# lxml                        # fast parser backend for bs4
+# firecrawl-py                # managed web scraping
+# google-api-python-client    # Google Workspace APIs
+# google-auth-oauthlib        # Google OAuth flow
+# gspread                     # Google Sheets convenience wrapper
+# pandas                      # tabular data wrangling
+# ──────────────────────────────────────────────────────────────

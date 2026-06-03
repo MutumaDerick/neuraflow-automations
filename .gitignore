@@ -1,0 +1,53 @@
+# ──────────────────────────────────────────────────────────────
+# Secrets & credentials — NEVER commit these
+# ──────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.key
+service-account*.json
+
+# ──────────────────────────────────────────────────────────────
+# Private strategy docs — local only (this repo is public)
+# ──────────────────────────────────────────────────────────────
+reference/*
+!reference/README.md
+
+# Local agent-instructions mirror (the tracked copy is AGENTS.md)
+/CLAUDE.md
+
+# ──────────────────────────────────────────────────────────────
+# Temporary / regenerable files (per AGENTS.md, .tmp/ is disposable)
+# ──────────────────────────────────────────────────────────────
+.tmp/*
+!.tmp/.gitkeep
+*.log
+
+# Generated reports (deliverables) — keep the folder, ignore the PDFs
+reports/*.pdf
+!reports/.gitkeep
+
+# ──────────────────────────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ──────────────────────────────────────────────────────────────
+# OS / editor cruft
+# ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/

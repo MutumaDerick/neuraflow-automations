@@ -1,0 +1,23 @@
+# Neuraflow report branding. Read by tools/render_report_pdf.py via tomllib.
+# Theme: light editorial — warm paper, dark header band, terracotta accent.
+
+name = "Neuraflow"
+tagline = "SaaS MVPs & Claude-powered AI agents — Bubble.io + the full Anthropic stack."
+report_title = "Competitive Intelligence"
+theme = "light"
+logo_mark = "assets/neuraflow_mark.svg"          # vector mark, embedded in the header
+confidential_note = "Neuraflow · Confidential"
+
+[palette]
+paper            = "#FBF9F6"   # warm off-white page background
+ink              = "#1F1B17"   # body text
+header           = "#1A1714"   # dark masthead band
+header_text      = "#FBF9F6"   # text on the dark band
+header_text_dim  = "#B4ACA4"   # secondary text on the dark band
+accent           = "#C75B39"   # terracotta — headings, rules, P1 chips, "flow"
+muted            = "#7A736B"   # captions, secondary text
+hairline         = "#E3DCD3"   # thin rules / table borders
+table_header_bg  = "#1A1714"   # competitor table header fill
+table_header_text= "#FBF9F6"
+table_row_alt    = "#F3ECE4"   # zebra striping
+amber            = "#B8862F"   # P2 priority chip
